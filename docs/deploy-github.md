@@ -30,7 +30,7 @@ git init
 git add .
 git commit -m "Initial commit: portfolio Next.js"
 git branch -M main
-git remote add origin https://github.com/hendiksaputra/portfolio.git
+git remote add origin https://github.com/hendiksaputra/portofolio.git
 git push -u origin main
 ```
 
@@ -49,7 +49,7 @@ ssh hendiksaputra@103.172.204.34
 ### 1. Clone repository
 
 ```bash
-git clone https://github.com/hendiksaputra/portfolio.git ~/portfolio
+git clone https://github.com/hendiksaputra/portofolio.git ~/portfolio
 cd ~/portfolio
 ```
 
@@ -114,7 +114,7 @@ Copy output → GitHub → **Settings → SSH and GPG keys → New SSH key**
 Lalu clone dengan SSH:
 
 ```bash
-git clone git@github.com:hendiksaputra/portfolio.git ~/portfolio
+git clone git@github.com:hendiksaputra/portofolio.git ~/portfolio
 ```
 
 ---
@@ -125,7 +125,7 @@ git clone git@github.com:hendiksaputra/portfolio.git ~/portfolio
 |---------|--------|
 | `git: command not found` | `sudo apt install git` |
 | `npm: command not found` | Install Node.js 20+: `curl -fsSL https://deb.nodesource.com/setup_20.x \| sudo -E bash - && sudo apt install -y nodejs` |
-| Build gagal (memory) | Tambah swap: `sudo fallocate -l 2G /swapfile && sudo chmod 600 /swapfile && sudo mkswap /swapfile && sudo swapon /swapfile` |
+| Build gagal: Failed to fetch Google Fonts | Server tidak bisa akses fonts.googleapis.com — proyek sudah pakai system fonts, pull ulang lalu deploy |
 | Port 3002 sudah dipakai | `pm2 delete portfolio` lalu deploy ulang |
 | Permission denied (git pull) | Setup SSH key atau gunakan Personal Access Token |
 

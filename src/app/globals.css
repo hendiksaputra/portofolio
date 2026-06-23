@@ -12,8 +12,9 @@
   --color-accent-light: #60a5fa;
   --color-accent-dark: #2563eb;
   --color-success: #10b981;
-  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
-  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --font-sans: "Inter Variable", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono Variable", "JetBrains Mono", ui-monospace,
+    monospace;
 }
 
 @layer base {
