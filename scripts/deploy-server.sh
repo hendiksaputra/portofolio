@@ -18,7 +18,7 @@ echo "[1/5] Pull latest code..."
 git pull origin main
 
 echo "[2/5] Install dependencies..."
-npm ci
+npm install
 
 echo "[3/5] Build application..."
 npm run build
