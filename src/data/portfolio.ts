@@ -19,6 +19,7 @@ export const navLinks = [
   { href: "#beranda", label: "Beranda" },
   { href: "#tentang", label: "Tentang" },
   { href: "#layanan", label: "Layanan" },
+  { href: "#paket", label: "Paket" },
   { href: "#keahlian", label: "Keahlian" },
   { href: "#proyek", label: "Proyek" },
   { href: "#pengalaman", label: "Pengalaman" },
@@ -55,6 +56,75 @@ export const services = [
     tags: ["PHP", "MySQL", "Redis", "Queue"],
   },
 ];
+
+export const servicePackages = [
+  {
+    id: "paket-1",
+    name: "Paket 1",
+    title: "Pembuatan Website Company Profile",
+    priceMin: 2500000,
+    priceMax: 5000000,
+    description:
+      "Website profesional untuk memperkenalkan perusahaan Anda secara online. Tampilan modern, responsif di semua perangkat, dan dilengkapi halaman profil, layanan, galeri, serta formulir kontak siap deploy.",
+    features: [
+      "Desain UI modern & mobile-friendly",
+      "Halaman Beranda, Tentang, Layanan & Kontak",
+      "Formulir kontak & integrasi WhatsApp",
+      "Optimasi SEO dasar",
+      "Gratis setup domain & hosting guidance",
+    ],
+    tags: ["Next.js", "Laravel", "Responsive", "SEO"],
+    icon: "globe" as const,
+    featured: false,
+  },
+  {
+    id: "paket-2",
+    name: "Paket 2",
+    title: "Sistem CRUD Laravel",
+    priceMin: 3000000,
+    priceMax: 10000000,
+    description:
+      "Aplikasi web custom untuk mengelola data bisnis — tambah, ubah, hapus, dan cari data dengan mudah. Dilengkapi login admin, dashboard, pencarian, filter, dan export laporan sesuai kebutuhan operasional Anda.",
+    features: [
+      "Panel admin dengan role & hak akses",
+      "CRUD lengkap + pencarian & filter",
+      "Dashboard ringkasan data",
+      "Export Excel / PDF",
+      "Database MySQL & dokumentasi sistem",
+    ],
+    tags: ["Laravel", "MySQL", "Admin Panel", "REST API"],
+    icon: "database" as const,
+    featured: true,
+  },
+  {
+    id: "paket-3",
+    name: "Paket 3",
+    title: "Integrasi WhatsApp API",
+    priceMin: 1500000,
+    priceMax: 5000000,
+    description:
+      "Hubungkan bisnis Anda dengan pelanggan melalui WhatsApp. Kirim notifikasi otomatis, balasan pesan, reminder transaksi, dan integrasikan ke sistem website atau aplikasi yang sudah berjalan.",
+    features: [
+      "Notifikasi otomatis (order, pembayaran, dll.)",
+      "Auto-reply & template pesan",
+      "Integrasi ke sistem existing",
+      "Webhook & log riwayat pesan",
+      "Setup API Gateway WhatsApp Business",
+    ],
+    tags: ["WhatsApp API", "Webhook", "Automation", "PHP"],
+    icon: "message" as const,
+    featured: false,
+  },
+];
+
+export function formatPrice(amount: number): string {
+  return new Intl.NumberFormat("id-ID", {
+    style: "currency",
+    currency: "IDR",
+    minimumFractionDigits: 0,
+    maximumFractionDigits: 0,
+  }).format(amount);
+}
 
 export const skills = [
   {
